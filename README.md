@@ -3,7 +3,7 @@
  ### [YouTube Demonstration](https://youtu.be/7eJexJVCqJo)
 
 <h2>Description</h2>
-Project consists of a simple PowerShell script that walks the user through "zeroing out" (wiping) any drives that are connected to the system. The utility allows you to select the target disk and choose the number of passes that are performed. The PowerShell script will configure a diskpart script file based on the user's selections and then launch Diskpart to perform the disk sanitization.
+The fundamental building blocks of how agent’s are built from models, instructions, and tools; and how application developers can write code to submit prompts to models and agents, it’s time to see how all of this can come together in an agentic application.
 <br />
 
 
@@ -21,5 +21,17 @@ Project consists of a simple PowerShell script that walks the user through "zero
 <p align="center">
 Creating AI Chat Agent Using Azure Foundry <br/>
 <img src="https://i.imgur.com/Qh8sZO9.png"80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+
+<p align="center">
+Creating AI Chat Agent Using Azure Foundry <br/>
+<img src="https://i.imgur.com/eUM0chE.png"80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+
+<p align="center">
+Explored key elements of AI agents, including large language models, instructions, tools, and client applications. <br/>
+<img src="https://i.imgur.com/Ri8NSQk.png"80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
