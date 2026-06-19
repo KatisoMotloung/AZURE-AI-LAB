@@ -20,6 +20,6 @@ Project consists of a simple PowerShell script that walks the user through "zero
 
 <p align="center">
 Creating AI Chat Agent Using Azure Foundry <br/>
-<img src="https://imgur.com/Qh8sZO9" width="80%" alt="Disk Sanitization Steps"/>
+<img src="https://i.imgur.com/Qh8sZO9.png"80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
